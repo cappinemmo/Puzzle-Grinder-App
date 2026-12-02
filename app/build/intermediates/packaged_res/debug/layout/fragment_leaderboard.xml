@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="?android:attr/colorBackground">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Leaderboard" android:textSize="24sp" android:textStyle="bold"
+            android:textColor="?attr/colorOnBackground" android:layout_marginBottom="4dp"/>
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="Global · all time · puzzles solved" android:textSize="12sp"
+            android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="8dp"/>
+        <TextView android:id="@+id/tvYourRank" android:layout_width="wrap_content"
+            android:layout_height="wrap_content" android:text="" android:textSize="13sp"
+            android:textStyle="bold" android:textColor="?attr/colorPrimary"/>
+    </LinearLayout>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/card_stroke"/>
+    <androidx.recyclerview.widget.RecyclerView android:id="@+id/rvLeaderboard"
+        android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+</LinearLayout>

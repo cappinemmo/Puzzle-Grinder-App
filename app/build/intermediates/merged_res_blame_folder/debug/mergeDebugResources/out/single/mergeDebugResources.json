@@ -1,0 +1,162 @@
+[
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_fragment_profile.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_ic_launcher_background.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_bg_gold_pill.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/bg_gold_pill.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/menu_bottom_nav_menu.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_fragment_binairo.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/fragment_binairo.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_fragment_home.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/fragment_home.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_ic_leaderboard.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/ic_leaderboard.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_dialog_puzzle_picker.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/dialog_puzzle_picker.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_ic_home.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_item_shop.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/item_shop.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_activity_onboarding.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/activity_onboarding.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_ic_stats.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/ic_stats.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_ic_shop.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/ic_shop.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_activity_main.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_fragment_shop.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/fragment_shop.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.puzzlegrinder.app-debug-54:/layout_fragment_binairo.xml.flat",
+        "source": "com.puzzlegrinder.app-main-56:/layout/fragment_binairo.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_bg_rarity_badge.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/bg_rarity_badge.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_fragment_leaderboard.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/fragment_leaderboard.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_item_leaderboard.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/item_leaderboard.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_ic_puzzle.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/ic_puzzle.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_fragment_puzzle.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/fragment_puzzle.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_fragment_reward.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/fragment_reward.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/anim_fade_out.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/anim/fade_out.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/drawable_ic_profile.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/drawable/ic_profile.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_fragment_stats.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/fragment_stats.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/anim_slide_in_up.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/anim/slide_in_up.xml"
+    },
+    {
+        "merged": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-debug-54:/layout_activity_splash.xml.flat",
+        "source": "/mnt/linuxlab/home/dbullock1/.gradle/daemon/8.13/com.puzzlegrinder.app-main-56:/layout/activity_splash.xml"
+    }
+]

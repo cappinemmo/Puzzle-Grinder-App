@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <!-- Header -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="20dp">
+            <TextView
+                android:id="@+id/tvDisplayName"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="Player"
+                android:textSize="24sp"
+                android:textStyle="bold"
+                android:textColor="?attr/colorOnBackground" />
+            <TextView
+                android:id="@+id/tvGold"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 gold"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:textColor="@color/gold_text"
+                android:background="@drawable/bg_gold_pill"
+                android:paddingStart="14dp"
+                android:paddingEnd="14dp"
+                android:paddingTop="6dp"
+                android:paddingBottom="6dp" />
+        </LinearLayout>
+
+        <!-- Overview stats -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardElevation="0dp" app:cardCornerRadius="12dp"
+            app:strokeColor="@color/card_stroke" app:strokeWidth="1dp">
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="16dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                    <TextView android:id="@+id/tvTotalSolved"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0" android:textSize="26sp" android:textStyle="bold"
+                        android:textColor="?attr/colorOnBackground"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="solved" android:textSize="11sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/card_stroke"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                    <TextView android:id="@+id/tvLegendarySolved"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0" android:textSize="26sp" android:textStyle="bold"
+                        android:textColor="@color/rarity_legendary_fg"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="legendary" android:textSize="11sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+                <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/card_stroke"/>
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+                    <TextView android:id="@+id/tvTotalGold"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="0g" android:textSize="26sp" android:textStyle="bold"
+                        android:textColor="@color/gold_text"/>
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="earned" android:textSize="11sp" android:textColor="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Rarity breakdown -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="BY RARITY" android:textSize="11sp" android:letterSpacing="0.1"
+            android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="8dp"/>
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:layout_marginBottom="20dp"
+            app:cardElevation="0dp" app:cardCornerRadius="12dp"
+            app:strokeColor="@color/card_stroke" app:strokeWidth="1dp">
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="vertical" android:padding="16dp">
+
+                <!-- Header -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:orientation="horizontal" android:layout_marginBottom="8dp">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"
+                        android:text="Rarity" android:textSize="11sp" android:textStyle="bold" android:textColor="?attr/colorOnSurfaceVariant"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="Solved" android:gravity="center" android:textSize="11sp" android:textStyle="bold" android:textColor="?attr/colorOnSurfaceVariant"/>
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="Skipped" android:gravity="center" android:textSize="11sp" android:textStyle="bold" android:textColor="?attr/colorOnSurfaceVariant"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/card_stroke" android:layout_marginBottom="4dp"/>
+
+                <!-- Common -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="40dp"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"
+                        android:text="Common" android:textSize="13sp" android:textStyle="bold" android:textColor="@color/rarity_common_fg"/>
+                    <TextView android:id="@+id/tvCommonSolved" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="0" android:gravity="center" android:textSize="14sp" android:textColor="?attr/colorOnBackground"/>
+                    <TextView android:id="@+id/tvCommonSkipped" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="0" android:gravity="center" android:textSize="14sp" android:textColor="?attr/colorOnBackground"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/card_stroke"/>
+
+                <!-- Rare -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="40dp"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"
+                        android:text="Rare" android:textSize="13sp" android:textStyle="bold" android:textColor="@color/rarity_rare_fg"/>
+                    <TextView android:id="@+id/tvRareSolved" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="0" android:gravity="center" android:textSize="14sp" android:textColor="?attr/colorOnBackground"/>
+                    <TextView android:id="@+id/tvRareSkipped" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="0" android:gravity="center" android:textSize="14sp" android:textColor="?attr/colorOnBackground"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/card_stroke"/>
+
+                <!-- Epic -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="40dp"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"
+                        android:text="Epic" android:textSize="13sp" android:textStyle="bold" android:textColor="@color/rarity_epic_fg"/>
+                    <TextView android:id="@+id/tvEpicSolved" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="0" android:gravity="center" android:textSize="14sp" android:textColor="?attr/colorOnBackground"/>
+                    <TextView android:id="@+id/tvEpicSkipped" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="0" android:gravity="center" android:textSize="14sp" android:textColor="?attr/colorOnBackground"/>
+                </LinearLayout>
+                <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/card_stroke"/>
+
+                <!-- Legendary -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="40dp"
+                    android:orientation="horizontal" android:gravity="center_vertical">
+                    <TextView android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="2"
+                        android:text="Legendary" android:textSize="13sp" android:textStyle="bold" android:textColor="@color/rarity_legendary_fg"/>
+                    <TextView android:id="@+id/tvLegSolved" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="0" android:gravity="center" android:textSize="14sp" android:textColor="?attr/colorOnBackground"/>
+                    <TextView android:id="@+id/tvLegSkipped" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                        android:text="0" android:gravity="center" android:textSize="14sp" android:textColor="?attr/colorOnBackground"/>
+                </LinearLayout>
+
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Dev / account section -->
+        <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:text="DEVELOPER" android:textSize="11sp" android:letterSpacing="0.1"
+            android:textColor="?attr/colorOnSurfaceVariant" android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnCheatGold"
+            style="@style/Widget.Material3.Button.TonalButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="[DEV] +9999 Gold"
+            android:layout_marginBottom="8dp"/>
+
+        <Button
+            android:id="@+id/btnReset"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Reset All Progress"
+            android:textColor="#E53935"
+            app:strokeColor="#E53935"/>
+
+    </LinearLayout>
+</ScrollView>

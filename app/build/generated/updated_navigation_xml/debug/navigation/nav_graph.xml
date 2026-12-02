@@ -1,0 +1,59 @@
+<navigation
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+android:id="@+id/nav_graph"
+app:startDestination="@id/puzzleFragment" >
+<fragment
+    android:id="@+id/shopFragment"
+    android:name="com.puzzlegrinder.ui.shop.ShopFragment"
+    android:label="Shop" />
+<fragment
+    android:id="@+id/puzzleFragment"
+    android:name="com.puzzlegrinder.ui.puzzle.PuzzleFragment"
+    android:label="Puzzle" >
+
+    <action
+        android:id="@+id/action_puzzle_to_reward"
+        app:destination="@id/rewardFragment"
+        app:enterAnim="@anim/slide_in_up"
+        app:exitAnim="@anim/fade_out" />
+    <action
+        android:id="@+id/action_puzzle_to_binairo"
+        app:destination="@id/binairoFragment" />
+
+</fragment>
+<fragment
+    android:id="@+id/binairoFragment"
+    android:name="com.puzzlegrinder.ui.binairo.BinairoFragment"
+    android:label="Binairo" >
+
+    <action
+        android:id="@+id/action_binairo_to_reward"
+        app:destination="@id/rewardFragment"
+        app:enterAnim="@anim/slide_in_up"
+        app:exitAnim="@anim/fade_out" />
+
+</fragment>
+<fragment
+    android:id="@+id/profileFragment"
+    android:name="com.puzzlegrinder.ui.profile.ProfileFragment"
+    android:label="Profile" />
+<fragment
+    android:id="@+id/leaderboardFragment"
+    android:name="com.puzzlegrinder.ui.leaderboard.LeaderboardFragment"
+    android:label="Leaderboard" />
+<fragment
+    android:id="@+id/rewardFragment"
+    android:name="com.puzzlegrinder.ui.reward.RewardFragment"
+    android:label="Reward" >
+
+    <action
+        android:id="@+id/action_reward_to_puzzle"
+        app:destination="@id/puzzleFragment"
+        app:enterAnim="@anim/slide_in_up"
+        app:exitAnim="@anim/fade_out"
+        app:popUpTo="@id/puzzleFragment"
+        app:popUpToInclusive="true" />
+
+</fragment>
+</navigation>

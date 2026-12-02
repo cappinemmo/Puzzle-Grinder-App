@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ── Base ─────────────────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder.Base" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/gold_text</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="colorOutline">@color/card_stroke</item>
+    </style>
+
+    <!-- ── Classic (default) ────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#F4F3EE</item>
+        <item name="colorOnBackground">#1A1A2E</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1A1A2E</item>
+        <item name="colorOnSurfaceVariant">#888780</item>
+        <item name="colorPrimary">#534AB7</item>
+        <item name="android:statusBarColor">#F4F3EE</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- ── Dark ─────────────────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">#1A1A26</item>
+        <item name="colorOnBackground">#E8E4DC</item>
+        <item name="colorSurface">#1E1E28</item>
+        <item name="colorOnSurface">#E8E4DC</item>
+        <item name="colorOnSurfaceVariant">#7A7888</item>
+        <item name="colorPrimary">#8F87E8</item>
+        <item name="colorSecondary">@color/gold_text</item>
+        <item name="colorOutline">#2A2A38</item>
+        <item name="android:statusBarColor">#1A1A26</item>
+        <item name="android:navigationBarColor">#1E1E28</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- ── Ocean ────────────────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder.Ocean" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#D8EEFF</item>
+        <item name="colorOnBackground">#0D2B3E</item>
+        <item name="colorSurface">#EEF7FF</item>
+        <item name="colorOnSurface">#0D2B3E</item>
+        <item name="colorOnSurfaceVariant">#4A7A96</item>
+        <item name="colorPrimary">#0077B6</item>
+        <item name="android:statusBarColor">#D8EEFF</item>
+        <item name="android:navigationBarColor">#EEF7FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- ── Forest ───────────────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder.Forest" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#D8EECE</item>
+        <item name="colorOnBackground">#1A2C18</item>
+        <item name="colorSurface">#EFF7EB</item>
+        <item name="colorOnSurface">#1A2C18</item>
+        <item name="colorOnSurfaceVariant">#5A7050</item>
+        <item name="colorPrimary">#2D6A4F</item>
+        <item name="android:statusBarColor">#D8EECE</item>
+        <item name="android:navigationBarColor">#EFF7EB</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- ── Candy ────────────────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder.Candy" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#FAD8EC</item>
+        <item name="colorOnBackground">#2E0A1A</item>
+        <item name="colorSurface">#FFF0F8</item>
+        <item name="colorOnSurface">#2E0A1A</item>
+        <item name="colorOnSurfaceVariant">#A05070</item>
+        <item name="colorPrimary">#D4186C</item>
+        <item name="android:statusBarColor">#FAD8EC</item>
+        <item name="android:navigationBarColor">#FFF0F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- ── Midnight ─────────────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder.Midnight" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">#0E1222</item>
+        <item name="colorOnBackground">#DDD8C8</item>
+        <item name="colorSurface">#131726</item>
+        <item name="colorOnSurface">#DDD8C8</item>
+        <item name="colorOnSurfaceVariant">#5E6680</item>
+        <item name="colorPrimary">#C8A830</item>
+        <item name="colorSecondary">#C8A830</item>
+        <item name="colorOutline">#1E2236</item>
+        <item name="android:statusBarColor">#0E1222</item>
+        <item name="android:navigationBarColor">#131726</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <!-- ── Sunset ───────────────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder.Sunset" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#F0D8A8</item>
+        <item name="colorOnBackground">#2C1A08</item>
+        <item name="colorSurface">#FDF3E3</item>
+        <item name="colorOnSurface">#2C1A08</item>
+        <item name="colorOnSurfaceVariant">#9A6840</item>
+        <item name="colorPrimary">#C85A00</item>
+        <item name="android:statusBarColor">#F0D8A8</item>
+        <item name="android:navigationBarColor">#FDF3E3</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- ── Lavender ─────────────────────────────────────────────────────── -->
+    <style name="Theme.PuzzleGrinder.Lavender" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#DDD0F8</item>
+        <item name="colorOnBackground">#1E1430</item>
+        <item name="colorSurface">#F5F0FF</item>
+        <item name="colorOnSurface">#1E1430</item>
+        <item name="colorOnSurfaceVariant">#7060A0</item>
+        <item name="colorPrimary">#6040B0</item>
+        <item name="android:statusBarColor">#DDD0F8</item>
+        <item name="android:navigationBarColor">#F5F0FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <!-- Onboarding -->
+    <style name="Theme.PuzzleGrinder.Onboarding" parent="Theme.PuzzleGrinder" />
+
+</resources>

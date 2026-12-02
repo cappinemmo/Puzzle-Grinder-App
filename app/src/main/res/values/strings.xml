@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PuzzleGrinder</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_shop">Shop</string>
+    <string name="nav_leaderboard">Ranks</string>
+    <string name="btn_start">Start Grinding</string>
+    <string name="btn_done">Done</string>
+    <string name="btn_skip">Skip</string>
+    <string name="btn_next_puzzle">Next Puzzle</string>
+    <string name="msg_mistakes">There are mistakes in the puzzle solution.</string>
+    <string name="msg_so_far_so_good">So Far So Good. %d to go.</string>
+    <string name="msg_no_skips">No skips available yet!</string>
+    <string name="msg_not_enough_gold">Not enough gold!</string>
+    <string name="msg_unlocked">%s unlocked!</string>
+    <string name="msg_theme_applied">Theme applied!</string>
+    <string name="generating_puzzle">Generating puzzle…</string>
+</resources>

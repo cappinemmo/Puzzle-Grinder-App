@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<merger version="3"><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="main" generated-set="main$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res"><file name="fragment_puzzle" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/fragment_puzzle.xml" qualifiers="" type="layout"/><file name="fragment_reward" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/fragment_reward.xml" qualifiers="" type="layout"/><file name="fragment_shop" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/fragment_shop.xml" qualifiers="" type="layout"/><file name="activity_onboarding" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/activity_onboarding.xml" qualifiers="" type="layout"/><file name="item_shop" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/item_shop.xml" qualifiers="" type="layout"/><file name="fragment_home" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/fragment_home.xml" qualifiers="" type="layout"/><file name="fragment_leaderboard" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/fragment_leaderboard.xml" qualifiers="" type="layout"/><file name="item_leaderboard" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/item_leaderboard.xml" qualifiers="" type="layout"/><file name="dialog_puzzle_picker" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/dialog_puzzle_picker.xml" qualifiers="" type="layout"/><file name="activity_main" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/activity_main.xml" qualifiers="" type="layout"/><file path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/values-night/themes.xml" qualifiers="night-v8"><style name="Theme.PuzzleGrinder.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/purple_light</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorPrimaryContainer">@color/purple_dark</item>
+        <item name="android:colorBackground">@color/background_dark</item>
+        <item name="colorOnBackground">@color/on_background_dark</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorOnSurface">@color/on_background_dark</item>
+        <item name="colorOnSurfaceVariant">@color/on_surface_variant_dark</item>
+        <item name="colorOutline">#2A2A38</item>
+        <item name="android:statusBarColor">@color/background_dark</item>
+        <item name="android:navigationBarColor">@color/surface_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style></file><file name="ic_leaderboard" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/ic_leaderboard.xml" qualifiers="" type="drawable"/><file name="bg_rarity_badge" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/bg_rarity_badge.xml" qualifiers="" type="drawable"/><file name="ic_home" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/ic_home.xml" qualifiers="" type="drawable"/><file name="ic_shop" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/ic_shop.xml" qualifiers="" type="drawable"/><file name="bg_gold_pill" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/bg_gold_pill.xml" qualifiers="" type="drawable"/><file path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/values/colors.xml" qualifiers=""><color name="purple_primary">#534AB7</color><color name="purple_light">#7F77DD</color><color name="purple_dark">#3A3282</color><color name="background_light">#F5F5F0</color><color name="surface_light">#FFFFFF</color><color name="on_background_light">#1A1A2E</color><color name="on_surface_variant_light">#888780</color><color name="text_secondary">#888780</color><color name="background_dark">#0F0F13</color><color name="surface_dark">#16161F</color><color name="on_background_dark">#F0EDE8</color><color name="on_surface_variant_dark">#888780</color><color name="rarity_common_fg">#3D7A0A</color><color name="rarity_common_bg">#EAF3DE</color><color name="rarity_rare_fg">#1565C0</color><color name="rarity_rare_bg">#E3F0FF</color><color name="rarity_epic_fg">#534AB7</color><color name="rarity_epic_bg">#EEEDFE</color><color name="rarity_legendary_fg">#BA7517</color><color name="rarity_legendary_bg">#FDF3E3</color><color name="gold_text">#B8860B</color><color name="gold_pill_bg">#FEF9EE</color><color name="gold_pill_border">#DDB347</color><color name="card_stroke">#E0DDD8</color><color name="surface">#FFFFFF</color><color name="skip_button_text">#E53935</color><color name="cell_empty">#EBEBEB</color><color name="cell_marked">#BDBDBD</color><color name="cell_stroke">#D0CCC8</color><color name="player_row_highlight">#EEF0FF</color><color name="nav_indicator">#EEEDFE</color></file><file path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/values/themes.xml" qualifiers=""><style name="Theme.PuzzleGrinder" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#F4F3EE</item>
+        <item name="colorOnBackground">#1A1A2E</item>
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#1A1A2E</item>
+        <item name="colorOnSurfaceVariant">#888780</item>
+        <item name="colorPrimary">#534AB7</item>
+        <item name="android:statusBarColor">#F4F3EE</item>
+        <item name="android:navigationBarColor">#FFFFFF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style><style name="Theme.PuzzleGrinder.Onboarding" parent="Theme.PuzzleGrinder"/><style name="Theme.PuzzleGrinder.Midnight" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">#0E1222</item>
+        <item name="colorOnBackground">#DDD8C8</item>
+        <item name="colorSurface">#131726</item>
+        <item name="colorOnSurface">#DDD8C8</item>
+        <item name="colorOnSurfaceVariant">#5E6680</item>
+        <item name="colorPrimary">#C8A830</item>
+        <item name="colorSecondary">#C8A830</item>
+        <item name="colorOutline">#1E2236</item>
+        <item name="android:statusBarColor">#0E1222</item>
+        <item name="android:navigationBarColor">#131726</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style><style name="Theme.PuzzleGrinder.Lavender" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#DDD0F8</item>
+        <item name="colorOnBackground">#1E1430</item>
+        <item name="colorSurface">#F5F0FF</item>
+        <item name="colorOnSurface">#1E1430</item>
+        <item name="colorOnSurfaceVariant">#7060A0</item>
+        <item name="colorPrimary">#6040B0</item>
+        <item name="android:statusBarColor">#DDD0F8</item>
+        <item name="android:navigationBarColor">#F5F0FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style><style name="Theme.PuzzleGrinder.Candy" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#FAD8EC</item>
+        <item name="colorOnBackground">#2E0A1A</item>
+        <item name="colorSurface">#FFF0F8</item>
+        <item name="colorOnSurface">#2E0A1A</item>
+        <item name="colorOnSurfaceVariant">#A05070</item>
+        <item name="colorPrimary">#D4186C</item>
+        <item name="android:statusBarColor">#FAD8EC</item>
+        <item name="android:navigationBarColor">#FFF0F8</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style><style name="Theme.PuzzleGrinder.Forest" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#D8EECE</item>
+        <item name="colorOnBackground">#1A2C18</item>
+        <item name="colorSurface">#EFF7EB</item>
+        <item name="colorOnSurface">#1A2C18</item>
+        <item name="colorOnSurfaceVariant">#5A7050</item>
+        <item name="colorPrimary">#2D6A4F</item>
+        <item name="android:statusBarColor">#D8EECE</item>
+        <item name="android:navigationBarColor">#EFF7EB</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style><style name="Theme.PuzzleGrinder.Dark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:colorBackground">#1A1A26</item>
+        <item name="colorOnBackground">#E8E4DC</item>
+        <item name="colorSurface">#1E1E28</item>
+        <item name="colorOnSurface">#E8E4DC</item>
+        <item name="colorOnSurfaceVariant">#7A7888</item>
+        <item name="colorPrimary">#8F87E8</item>
+        <item name="colorSecondary">@color/gold_text</item>
+        <item name="colorOutline">#2A2A38</item>
+        <item name="android:statusBarColor">#1A1A26</item>
+        <item name="android:navigationBarColor">#1E1E28</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style><style name="Theme.PuzzleGrinder.Base" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorOnPrimary">@android:color/white</item>
+        <item name="colorSecondary">@color/gold_text</item>
+        <item name="colorOnSecondary">@android:color/white</item>
+        <item name="colorOutline">@color/card_stroke</item>
+    </style><style name="Theme.PuzzleGrinder.Sunset" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#F0D8A8</item>
+        <item name="colorOnBackground">#2C1A08</item>
+        <item name="colorSurface">#FDF3E3</item>
+        <item name="colorOnSurface">#2C1A08</item>
+        <item name="colorOnSurfaceVariant">#9A6840</item>
+        <item name="colorPrimary">#C85A00</item>
+        <item name="android:statusBarColor">#F0D8A8</item>
+        <item name="android:navigationBarColor">#FDF3E3</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style><style name="Theme.PuzzleGrinder.Ocean" parent="Theme.PuzzleGrinder.Base">
+        <item name="android:colorBackground">#D8EEFF</item>
+        <item name="colorOnBackground">#0D2B3E</item>
+        <item name="colorSurface">#EEF7FF</item>
+        <item name="colorOnSurface">#0D2B3E</item>
+        <item name="colorOnSurfaceVariant">#4A7A96</item>
+        <item name="colorPrimary">#0077B6</item>
+        <item name="android:statusBarColor">#D8EEFF</item>
+        <item name="android:navigationBarColor">#EEF7FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style></file><file path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/values/strings.xml" qualifiers=""><string name="app_name">PuzzleGrinder</string><string name="nav_home">Home</string><string name="nav_shop">Shop</string><string name="nav_leaderboard">Ranks</string><string name="btn_start">Start Grinding</string><string name="btn_done">Done</string><string name="btn_skip">Skip</string><string name="btn_next_puzzle">Next Puzzle</string><string name="msg_mistakes">There are mistakes in the puzzle solution.</string><string name="msg_so_far_so_good">So Far So Good. %d to go.</string><string name="msg_no_skips">No skips available yet!</string><string name="msg_not_enough_gold">Not enough gold!</string><string name="msg_unlocked">%s unlocked!</string><string name="msg_theme_applied">Theme applied!</string><string name="generating_puzzle">Generating puzzle…</string></file><file name="bottom_nav_menu" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/menu/bottom_nav_menu.xml" qualifiers="" type="menu"/><file name="fade_out" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/anim/fade_out.xml" qualifiers="" type="anim"/><file name="slide_in_up" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/anim/slide_in_up.xml" qualifiers="" type="anim"/><file name="ic_stats" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/ic_stats.xml" qualifiers="" type="drawable"/><file name="fragment_stats" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/fragment_stats.xml" qualifiers="" type="layout"/><file name="ic_profile" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/ic_profile.xml" qualifiers="" type="drawable"/><file name="fragment_profile" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/fragment_profile.xml" qualifiers="" type="layout"/><file name="ic_puzzle" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/ic_puzzle.xml" qualifiers="" type="drawable"/><file name="activity_splash" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/activity_splash.xml" qualifiers="" type="layout"/><file name="ic_launcher_background" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/ic_launcher_background.xml" qualifiers="" type="drawable"/><file name="ic_launcher_foreground" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/drawable/ic_launcher_foreground.xml" qualifiers="" type="drawable"/><file name="ic_launcher" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher_round" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-anydpi-v26/ic_launcher_round.xml" qualifiers="anydpi-v26" type="mipmap"/><file name="ic_launcher" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-hdpi/ic_launcher.webp" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-hdpi/ic_launcher_round.webp" qualifiers="hdpi-v4" type="mipmap"/><file name="ic_launcher" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-mdpi/ic_launcher.webp" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-mdpi/ic_launcher_round.webp" qualifiers="mdpi-v4" type="mipmap"/><file name="ic_launcher" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-xhdpi/ic_launcher.webp" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-xhdpi/ic_launcher_round.webp" qualifiers="xhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-xxhdpi/ic_launcher.webp" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-xxhdpi/ic_launcher_round.webp" qualifiers="xxhdpi-v4" type="mipmap"/><file name="ic_launcher" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-xxxhdpi/ic_launcher.webp" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="ic_launcher_round" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/mipmap-xxxhdpi/ic_launcher_round.webp" qualifiers="xxxhdpi-v4" type="mipmap"/><file name="fragment_binairo" path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/main/res/layout/fragment_binairo.xml" qualifiers="" type="layout"/></source></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="debug" generated-set="debug$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/src/debug/res"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated$Generated" generated="true" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~"><source path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/build/generated/res/resValues/debug"/></dataSet><dataSet aapt-namespace="http://schemas.android.com/apk/res-auto" config="generated" generated-set="generated$Generated" ignore_pattern="!.svn:!.git:!.ds_store:!*.scc:.*:&lt;dir>_*:!CVS:!thumbs.db:!picasa.ini:!*~:!&lt;dir>navigation"><source path="/mnt/linuxlab/home/dbullock1/cosc330/PuzzleGrinder/app/build/generated/res/resValues/debug"/></dataSet><mergedItems/></merger>

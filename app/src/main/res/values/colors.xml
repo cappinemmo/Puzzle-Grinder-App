@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand -->
+    <color name="purple_primary">#534AB7</color>
+    <color name="purple_light">#7F77DD</color>
+    <color name="purple_dark">#3A3282</color>
+
+    <!-- Light theme backgrounds -->
+    <color name="background_light">#F5F5F0</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="on_background_light">#1A1A2E</color>
+    <color name="on_surface_variant_light">#888780</color>
+    <color name="text_secondary">#888780</color>
+
+    <!-- Dark theme backgrounds -->
+    <color name="background_dark">#0F0F13</color>
+    <color name="surface_dark">#16161F</color>
+    <color name="on_background_dark">#F0EDE8</color>
+    <color name="on_surface_variant_dark">#888780</color>
+
+    <!-- Rarity: Common (green) -->
+    <color name="rarity_common_fg">#3D7A0A</color>
+    <color name="rarity_common_bg">#EAF3DE</color>
+
+    <!-- Rarity: Rare (blue) -->
+    <color name="rarity_rare_fg">#1565C0</color>
+    <color name="rarity_rare_bg">#E3F0FF</color>
+
+    <!-- Rarity: Epic (purple) -->
+    <color name="rarity_epic_fg">#534AB7</color>
+    <color name="rarity_epic_bg">#EEEDFE</color>
+
+    <!-- Rarity: Legendary (amber) -->
+    <color name="rarity_legendary_fg">#BA7517</color>
+    <color name="rarity_legendary_bg">#FDF3E3</color>
+
+    <!-- UI elements -->
+    <color name="gold_text">#B8860B</color>
+    <color name="gold_pill_bg">#FEF9EE</color>
+    <color name="gold_pill_border">#DDB347</color>
+    <color name="card_stroke">#E0DDD8</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="skip_button_text">#E53935</color>
+
+    <!-- Cell states -->
+    <color name="cell_empty">#EBEBEB</color>
+    <color name="cell_marked">#BDBDBD</color>
+    <color name="cell_stroke">#D0CCC8</color>
+
+    <!-- Player row highlight in leaderboard -->
+    <color name="player_row_highlight">#EEF0FF</color>
+
+    <!-- Nav -->
+    <color name="nav_indicator">#EEEDFE</color>
+</resources>
